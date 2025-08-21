@@ -1,6 +1,6 @@
 # 📝 ToDo List App
 
-A simple and responsive ToDo List Web Application built using React, TailwindCSS, and React Icons. This project allows users to add, edit, delete, and mark tasks as completed.
+A simple and responsive **ToDo List Web Application** built using **React**, **TailwindCSS**, and **React Icons**. This project allows users to add, edit, delete, and mark tasks as completed. 
 
 ---
 
@@ -17,7 +17,9 @@ A simple and responsive ToDo List Web Application built using React, TailwindCSS
 
 ## 🛠️ Tech Stack
 
-- React – JavaScript library for building user interfaces
-- TailwindCSS – Utility-first CSS framework for styling
-- React Icons – Icon library for React
+- **React** – JavaScript library for building user interfaces
+- **TailwindCSS** – Utility-first CSS framework for styling
+- **React Icons** – Icon library for React
+
+
 
